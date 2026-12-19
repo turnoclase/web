@@ -1,6 +1,6 @@
 # AGENTS.md — TurnoClase Web
 
-> **Fuente de verdad funcional:** el store `specs` vive en `../specs/` (`openspec store list`).
+> **Fuente de verdad funcional:** el store `turnoclase-specs` vive en `../specs/` (`openspec store list`).
 > Los specs de este repo son:
 > - `../specs/openspec/specs/sitio-web/spec.md`
 >
