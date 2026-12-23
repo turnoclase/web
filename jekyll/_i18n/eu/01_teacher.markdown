@@ -20,7 +20,7 @@ iOS-en gela kodean sakatzean edo Android-en hiru puntu bertikaletan sakatzean me
 <caption style="caption-side: bottom">Aplikazioaren menua iOS eta Android-en.</caption>
 <tbody>
 <tr>
-<td style="padding:3em;"><img src="/images/devices/teacher_ios_menu_es.png" alt=""/></td>
+<td style="padding:3em;"><img src="/images/devices/teacher_ios_menu_eu.png" alt=""/></td>
 <td style="padding:3em;"><img src="/images/devices/teacher_android_menu_es.png" alt=""/></td>
 </tr>
 </tbody>
