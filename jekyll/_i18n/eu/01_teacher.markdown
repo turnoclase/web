@@ -7,7 +7,7 @@ Ireki aplikazioa eta gela kode bakarra sortuko da automatikoki.
 <tbody>
 <tr>
 <td style="padding:3em;"><img src="/images/devices/teacher_ios_start.png" alt=""/></td>
-<td style="padding:3em;"><img src="/images/devices/teacher_android_start.png" alt=""/></td>
+<td style="padding:3em;"><img style="max-height: 2622px;" src="/images/devices/teacher_android_start.png" alt=""/></td>
 </tr>
 </tbody>
 </table>
@@ -21,7 +21,7 @@ iOS-en gela kodean sakatzean edo Android-en hiru puntu bertikaletan sakatzean me
 <tbody>
 <tr>
 <td style="padding:3em;"><img src="/images/devices/teacher_ios_menu_eu.png" alt=""/></td>
-<td style="padding:3em;"><img src="/images/devices/teacher_android_menu_eu.png" alt=""/></td>
+<td style="padding:3em;"><img style="max-height: 2622px;" src="/images/devices/teacher_android_menu_eu.png" alt=""/></td>
 </tr>
 </tbody>
 </table>

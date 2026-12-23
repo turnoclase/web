@@ -7,7 +7,7 @@ Solo abre la aplicación y se generará un código único de aula.
 <tbody>
 <tr>
 <td style="padding:3em;"><img src="/images/devices/teacher_ios_start.png" alt=""/></td>
-<td style="padding:3em;"><img src="/images/devices/teacher_android_start.png" alt=""/></td>
+<td style="padding:3em;"><img style="max-height: 2622px;" src="/images/devices/teacher_android_start.png" alt=""/></td>
 </tr>
 </tbody>
 </table>
@@ -21,7 +21,7 @@ Una pulsación sobre el código de aula en iOS o sobre los tres puntos verticale
 <tbody>
 <tr>
 <td style="padding:3em;"><img src="/images/devices/teacher_ios_menu_es.png" alt=""/></td>
-<td style="padding:3em;"><img src="/images/devices/teacher_android_menu_es.png" alt=""/></td>
+<td style="padding:3em;"><img style="max-height: 2622px;" src="/images/devices/teacher_android_menu_es.png" alt=""/></td>
 </tr>
 </tbody>
 </table>
