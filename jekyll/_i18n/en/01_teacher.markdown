@@ -14,7 +14,7 @@ Just load the app and a unique classroom code will be generated.
 
 ## Advanced options
 
-Tapping the classroom code on iOS or the three vertical dots on Android shows the menu.
+Tapping the classroom code shows the menu.
 
 <table>
 <caption style="caption-side: bottom">App menu on iOS and Android.</caption>
@@ -29,6 +29,7 @@ Tapping the classroom code on iOS or the three vertical dots on Android shows th
 Available options:
 
 - __PIN to share the classroom__: for using with the `Connect to another classroom` feature (see below).
+- __Set classroom label__: set a label to easily identify each classroom.
 - __Set wait time__: define the time, in minutes, a student has to wait before asking for a turn again (defaults to 5 minutes).
 - __Add/Delete classroom__: create and remove additional classrooms.
 - __Connect to another classroom__: allows two or more teachers to share same classroom queue.

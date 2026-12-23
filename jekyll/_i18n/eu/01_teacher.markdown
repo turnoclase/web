@@ -14,7 +14,7 @@ Ireki aplikazioa eta gela kode bakarra sortuko da automatikoki.
 
 ## Aukera aurreratuak
 
-iOS-en gela kodean sakatzean edo Android-en hiru puntu bertikaletan sakatzean menua agertzen da.
+Gela kodean sakatzean menua agertzen da.
 
 <table>
 <caption style="caption-side: bottom">Aplikazioaren menua iOS eta Android-en.</caption>
@@ -29,6 +29,7 @@ iOS-en gela kodean sakatzean edo Android-en hiru puntu bertikaletan sakatzean me
 Erabilgarri dauden aukerak:
 
 - __Gela partekatzeko PIN kodea__: `Beste gela batera konektatu` aukerarekin erabiltzeko (ikus behean).
+- __Gela etiketatu__: ikasgela bakoitza errazago identifikatzeko etiketa bat ezarri.
 - __Itxaroteko denbora ezarri__: ikasle batek berriro txanda eskatu ahal izateko itxaron behar duen denbora, minututan, ezartzen du (lehenespenez 5 minutu).
 - __Gela gehitu/ezabatu__: gela gehigarriak sortu eta ezabatu.
 - __Beste gela batera konektatu__: bi irakasleri edo gehiagori ikasle lerro bera partekatzea ahalbidetzen die.
